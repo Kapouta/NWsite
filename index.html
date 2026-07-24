@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EVE Industry Manager</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="nav">
+    <h1><span class="dot"></span>EVE Industry Manager</h1>
+    <div class="nav-session" id="nav-session">
+      <!-- rempli par app.js -->
+    </div>
+  </div>
+
+  <div id="gate" class="gate" style="display:none;">
+    <h2 class="amber-text">Acces reserve a la corporation</h2>
+    <p style="margin-top:10px; color: var(--muted);">Connecte-toi avec un personnage membre de la corporation pour reserver des blueprints et suivre la production.</p>
+    <button id="gate-login" style="margin-top:16px;">Se connecter avec EVE Online</button>
+  </div>
+
+  <div class="layout" id="layout" style="display:none;">
+    <div class="panel">
+      <div class="panel-header">File de production</div>
+      <div class="queue" id="queue"><!-- job-cards injectees ici --></div>
+    </div>
+
+    <div class="stack-gap">
+      <div class="panel">
+        <div class="panel-header">Materiaux</div>
+        <div class="split">
+          <div class="split-col owned">
+            <h3>Possedes</h3>
+            <div id="owned-list"></div>
+          </div>
+          <div class="split-col missing">
+            <h3>Manquant</h3>
+            <div id="missing-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">Produits finis</div>
+        <div class="finished-list" id="finished-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/pkce.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

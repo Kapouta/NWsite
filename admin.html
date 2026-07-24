@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin — EVE Industry Manager</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="nav">
+    <h1><span class="dot"></span>EVE Industry Manager</h1>
+  </div>
+
+  <div class="gate">
+    <h2>Generer le token de synchronisation ESI</h2>
+    <p style="max-width: 560px; margin: 12px auto; color: var(--muted);">
+      A faire une seule fois, avec un personnage ayant les droits corpo necessaires
+      (Comptable / Directeur selon les endpoints). Le refresh token genere doit
+      etre colle dans le secret GitHub <code>EVE_REFRESH_TOKEN</code> — il permet
+      au workflow planifie de lire les assets, blueprints et jobs de la corpo
+      sans qu'aucun membre n'ait besoin de partager ses propres droits.
+    </p>
+    <button id="admin-login">Se connecter avec le personnage de synchro</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/pkce.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    document.getElementById("admin-login").addEventListener("click", () => EveAuth.login("admin"));
+  </script>
+</body>
+</html>

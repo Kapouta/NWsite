@@ -1,0 +1,10 @@
+{
+  "_comment": "Fichier ecrase automatiquement par .github/workflows/sync-eve-data.yml — ne pas editer a la main.",
+  "generated_at": "2026-07-19T00:00:00Z",
+  "items": [
+    { "type_id": 34, "name": "Tritanium", "quantity": 12000 },
+    { "type_id": 35, "name": "Pyerite", "quantity": 800 },
+    { "type_id": 36, "name": "Mexallon", "quantity": 200 },
+    { "type_id": 11399, "name": "Morphite", "quantity": 0 }
+  ]
+}

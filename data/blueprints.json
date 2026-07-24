@@ -1,0 +1,37 @@
+{
+  "_comment": "Catalogue maintenu a la main. 'id' doit rester stable (utilise comme cle dans Supabase). 'type_id' sert a faire le lien avec les jobs ESI actifs dans data/jobs.json.",
+  "items": [
+    {
+      "id": "punisher-hull",
+      "name": "Punisher",
+      "type_id": 597,
+      "build_time_seconds": 7200,
+      "materials": [
+        { "type_id": 34, "name": "Tritanium", "qty": 5000 },
+        { "type_id": 35, "name": "Pyerite", "qty": 1200 },
+        { "type_id": 36, "name": "Mexallon", "qty": 800 },
+        { "type_id": 11399, "name": "Morphite", "qty": 2 }
+      ]
+    },
+    {
+      "id": "heat-coating-run",
+      "name": "Heat-Resistant Coating",
+      "type_id": 11563,
+      "build_time_seconds": 3600,
+      "materials": [
+        { "type_id": 34, "name": "Tritanium", "qty": 400 },
+        { "type_id": 36, "name": "Mexallon", "qty": 150 }
+      ]
+    },
+    {
+      "id": "rifter-hull",
+      "name": "Rifter",
+      "type_id": 587,
+      "build_time_seconds": 5400,
+      "materials": [
+        { "type_id": 34, "name": "Tritanium", "qty": 4200 },
+        { "type_id": 35, "name": "Pyerite", "qty": 900 }
+      ]
+    }
+  ]
+}
